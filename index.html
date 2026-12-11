@@ -23,7 +23,7 @@
                   Syed Mumtahin Mahmud (Dipto)
                 </p>
                 <p>
-		I am a Computer Science and Engineering graduate from the <a href="https://www.du.ac.bd/">University of Dhaka</a>. My research centers on the reasoning capabilities of <b>Large Language Models (LLMs)</b>, with a particular focus on <b>structured, symbolic, and computational reasoning</b>. My recent work investigates whether LLMs can synthesize formal computational artifacts, such as automata, from natural language and formal specifications, using this as a controlled and verifiable testbed for reasoning ability beyond surface-level language generation. This direction builds on a strong foundation in deep learning developed through prior research in <b>computer vision</b> and <b>image restoration</b>.
+		I am a Computer Science and Engineering graduate from the <a href="https://www.du.ac.bd/">University of Dhaka</a>. My research centers on <b>Natural Language Processing</b> and <b>Large Language Models (LLMs)</b>, particularly whether they can <b>reason reliably and efficiently in structured symbolic and code-related domains</b>. My work focuses on building <b>benchmarks and automated evaluation frameworks</b> that separate outputs that merely look correct from those that are behaviorally correct, such as LLM-synthesized pushdown automata and context-free grammars, and on using <b>parameter-efficient fine-tuning</b> to make smaller models competitive with much larger ones. This direction builds on a strong foundation in deep learning developed through prior research in <b>computer vision</b> and <b>image restoration</b>.
 <br>
 Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.ai/">Cognitive Agents and Interaction Lab</a> at the <a href="https://www.du.ac.bd/">University of Dhaka</a>, advised by <a href="https://mmkhansajeeb.com/">Dr. Md Mosaddek Khan</a>, where I work on projects related to <b>LLM reasoning and evaluation</b>, <b>Graph Neural Networks</b>, and <b>medical imaging</b>.
 
@@ -33,7 +33,7 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
                   <a href="data/CV_Syed_Mumtahin_Mahmud.pdf">CV</a> &nbsp;/&nbsp;
                   <!-- <a href="data/JonBarron-bio.txt">Bio</a> &nbsp;/&nbsp; -->
                   <a href="https://scholar.google.com/citations?user=yyWkZfYAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
-                  <a href="www.linkedin.com/in/syedmumtahinmahmud">LinkedIn</a> &nbsp;/&nbsp;
+                  <a href="https://www.linkedin.com/in/syedmumtahinmahmud">LinkedIn</a> &nbsp;/&nbsp;
                   <a href="https://github.com/Dip-to/">Github</a>
                 </p>
               </td>
@@ -47,7 +47,7 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
               <td style="padding:16px;width:100%;vertical-align:middle">
                 <h2>Research</h2>
                 <p>
-                My research interests lie in <strong>natural language processing</strong> and <strong>large language models</strong>, with a focus on <strong>structured computational reasoning, formal reasoning benchmarks, and LLM evaluation</strong>. A central line of my work asks whether LLMs can move beyond describing computation to actually constructing it, introducing the task of synthesizing pushdown automata from context-free language specifications and showing that even state-of-the-art models struggle to construct executable automata reliably, with performance degrading sharply as language complexity increases. I am broadly interested in extending this line of inquiry to other formal and symbolic reasoning tasks, as well as to the evaluation of LLM reasoning in educational and human-centered contexts.
+                My research interests lie in <strong>natural language processing</strong> and <strong>large language models</strong>, with a focus on <strong>structured computational reasoning, formal reasoning benchmarks, and LLM evaluation</strong>. A central line of my work asks whether LLMs can move beyond describing computation to actually constructing it. I introduced the task of synthesizing pushdown automata from context-free language specifications and extended this <em>build-versus-behavior</em> evaluation to LLM-generated context-free grammars, showing that models often produce automata and grammars that build and run successfully but define the wrong language. A related line studies whether LLMs can <strong>judge code without executing it</strong>, where I found that QLoRA fine-tuning lets small open-weight models rival much larger prompted ones, while execution-dependent failures remain hardest to predict. Going forward, I am motivated to explore reliable and efficient reasoning more broadly, including <strong>multimodal settings</strong>.
                 </p>
                 <p>
                 My prior research experience spans <strong>computer vision and deep learning</strong>, including large-scale dataset construction for image deblurring, Vision Transformer and frequency-domain architectures for image restoration, medical imaging, and Graph Neural Networks, as well as <strong>educational data mining</strong> through large-scale analysis of iterative programming submission traces. This background continues to inform how I approach rigorous, evaluation-driven research design.
@@ -73,7 +73,7 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
               </td>
               <td style="padding:16px">
                 <a href="https://www.du.ac.bd/" style="font-size:25px">University of Dhaka</a><br>
-                <p style="font-size:15px">BS.c in Computer Science and Engineering, <b>(CGPA 3.77/4.00)</b>, Position: <b>5th</b>, top <b>10%</b> of class,</p>
+                <p style="font-size:15px">B.Sc. in Computer Science and Engineering, <b>(CGPA 3.77/4.00)</b>, Position: <b>5th</b>, top <b>10%</b> of class,</p>
                 <p><b>Jan 2020 - March 2025</b></p>
               </td>
             </tr>
@@ -113,12 +113,45 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
                   <a href="">S. M. Muhtasimul Hasan</a>,
                   <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>
                   <br>
-                  <em>Proceedings of the 2026 Conference on <strong>Empirical Methods in Natural Language Processing (EMNLP)</strong>, 2026</em>
+                  <em>Findings of the Association for Computational Linguistics: <strong>EMNLP 2026</strong></em>
                   <br>
                   <!-- <a href="">download</a> -->
                   
                   <p>
                     We ask whether LLMs can build formal computational machines, not just describe them. We introduce the task of pushdown automaton synthesis from context-free language specifications, with a benchmark of 41 CFLs and 50 labeled test strings each, and an automated framework that separates structural buildability from execution-based correctness. Evaluating six state-of-the-art models, we find that even the strongest system reaches only 75.6% accuracy while others fall below 15%, with logical errors dominating and failures rising sharply with language complexity. PDA synthesis thus offers a controlled, verifiable testbed for structured symbolic reasoning.
+                  </p>
+                </td>
+          </tr>
+
+          <!-- CFG Paper (EACL) -->
+          <tr onmouseout="r2r_stop()" onmouseover="r2r_start()">
+
+              <td style="padding:16px;width:30%;vertical-align:middle">
+              <div class="comparison-wrapper">
+                  <div class="sal-container">
+                      <div class="bal-before">
+                          <img src="images/cfg.png" alt="CFG structural families and user workflows" width="250">
+
+                      </div>
+                  </div>
+              </div>
+              </td>
+              <td style="padding:8px;width:70%;vertical-align:middle">
+                  <a href="">
+                      <span class="papertitle">Beyond Build Validity: Evaluating Behavioral Correctness in LLM-Generated Context-Free Grammars</span>
+                  </a>
+                  <br>
+                  <a href="">S. M. Muhtasimul Hasan</a>,
+                  <a href="">Shahriyar Zaman Ridoy</a>,
+                  <strong> Syed Mumtahin Mahmud</strong>,
+                  <a href="">Nazira Jesmin Lina</a>,
+                  <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>
+                  <br>
+                  <em>Proceedings of the <strong>European Chapter of the Association for Computational Linguistics (EACL)</strong>, 2027 (to appear)</em>
+                  <br>
+
+                  <p>
+                    A grammar that builds is not necessarily a grammar that is correct. We extend build-versus-behavior evaluation to LLM-generated context-free grammars with CFGBench, a benchmark organized around structural families (counting, equality, union, balanced brackets, reversal, and arithmetic constraints) that mirror real workflows such as protocol fuzzing, hierarchical planning, test generation, and parser development. Our automated pipeline separates structural build failures from execution-level logical errors, revealing that models frequently produce grammars that compile and run successfully yet define the wrong language.
                   </p>
                 </td>
           </tr>
@@ -141,13 +174,13 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
                       <span class="papertitle">Can LLMs Judge Code Without Execution? Predicting Code-Submission Verdicts from Problem Descriptions and Source Code</span>
                   </a>
                   <br>
-                  <strong> Syed Mumtahin Mahmud</strong>,
                   <a href="">Nazira Jesmin Lina</a>,
+                  <strong> Syed Mumtahin Mahmud</strong>,
                   <a href="">Nafiul Hasan Anik</a>,
                   <a href="">Md. Fahim Arefin</a>,
                   <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>
                   <br>
-                  <em>Under Review, AAAI Conference on Artificial Intelligence (AAAI), 2027</em>
+                  <em>Under Review, <strong>ACL Rolling Review (ARR)</strong>, October 2026</em>
                   <br>
                   <!-- <a href="">download</a> -->
 
@@ -188,6 +221,29 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
 
                   <p>
                     We study how well LLMs capture developer intent when generating commit messages, using 500 pre-LLM-era GNU Coreutils commits. Comparing LLM-generated and developer-written messages with BERTScore-F1 under source-only and all-file diff settings, we find high semantic similarity (above 0.81), with ChatGPT-5.5 slightly ahead of Claude Sonnet 4.6, and richer all-file diff context helping more consistently than switching models. SHAP-based feature analysis shows that added and updated code lines drive generation most, which interviews with five developers and five test engineers corroborate, while practitioners stress that useful messages must also explain why a change was made.
+                  </p>
+                </td>
+          </tr>
+
+          <!-- HGAT -->
+          <tr onmouseout="r2r_stop()" onmouseover="r2r_start()">
+              <td style="padding:16px;width:30%;vertical-align:middle">
+              </td>
+              <td style="padding:8px;width:70%;vertical-align:middle">
+                  <a href="">
+                      <span class="papertitle">HGAT: Addressing Node Integration Skewness in Graph Neural Networks Using Hop-Wise Attention</span>
+                  </a>
+                  <br>
+                  <a href="">Abdullah Al Thaki</a>,
+                  <strong> Syed Mumtahin Mahmud</strong>,
+                  <a href="">Md Mahmudur Rahman</a>,
+                  <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>
+                  <br>
+                  <em>Under Review</em>
+                  <br>
+
+                  <p>
+                    We study node integration skewness in Graph Neural Networks and propose HGAT, which uses hop-wise attention to address it.
                   </p>
                 </td>
           </tr>
@@ -249,8 +305,8 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
                   <a href="">Mahdi Mohd Hossain Noki</a>,
                   <a href="https://prothitoshovon.github.io/">Prothito Shovon Majumder</a>,
                   <a href> Abdul Mohaimen Al Radi</a>,
-                  <a href="">Md. Haider Ali</a>
-                  <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>,
+                  <a href="">Md. Haider Ali</a>,
+                  <a href="https://mmkhansajeeb.com/">Md Mosaddek Khan</a>
                   <br>
                   <em>Proceedings of the 18th <strong>International Conference on Agents and Artificial Intelligence (ICAART)</strong>, 2026</em>
                   <br>
@@ -317,10 +373,16 @@ Currently, I am a <b>Research Assistant</b> at the <a href="https://cognistorm.a
 								 </div>
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
-                <p> <b>Research Assistant</b>, <a href="https://cognistorm.ai/">Cognitive Agents and Interaction Lab</a>, University of Dhaka<br> July 2025 - Present<br> Advised by <a href="https://mmkhansajeeb.com/">Dr. Md Mosaddek Khan</a><br>Working on projects related to image deblurring, medical imaging, LLM, and Graph Neural Network.</p>
+                <p> <b>Research Assistant</b>, <a href="https://cognistorm.ai/">Cognitive Agents and Interaction Lab</a>, University of Dhaka<br> July 2025 - Present<br> Advised by <a href="https://mmkhansajeeb.com/">Dr. Md Mosaddek Khan</a></p>
+                <ul style="margin-top:0">
+                  <li>Collaborated on research published in EMNLP, EACL, ICAART, DMLR, and Data in Brief.</li>
+                  <li>Researched LLM reasoning on structured and code tasks, including automaton synthesis and verdict prediction benchmarks.</li>
+                  <li>Developed Vision Transformer&ndash;based image deblurring methods and the largest image deblurring dataset.</li>
+                </ul>
 
               </td>
             </tr>
+            <!-- Hidden for now: Turing and One Data Labs
             <tr>
               <td align="center" style="padding:16px;width:20%;vertical-align:middle ;">
 						     <div class="colored-box">
@@ -340,10 +402,11 @@ ing multistep reasoning and decision making scenarios. Created specialized train
 								 </div>
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
-                <p> <b>Junior Data Analyst</b>, <a href="https://onedatalabs.com/">One Data Labs</a><br> May 2024 - Septemeber 2024<br> Actively involved in the meticulous examination and transformation of unprocessed data to extract valuable insights, streamline operations, and support strategic initiatives, ensuring accuracy & integrity. </p>
+                <p> <b>Junior Data Analyst</b>, <a href="https://onedatalabs.com/">One Data Labs</a><br> May 2024 - September 2024<br> Actively involved in the meticulous examination and transformation of unprocessed data to extract valuable insights, streamline operations, and support strategic initiatives, ensuring accuracy & integrity. </p>
 
               </td>
             </tr>
+            -->
           </tbody></table>
 <!-- International Programs -->
         <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;">
@@ -368,6 +431,28 @@ ing multistep reasoning and decision making scenarios. Created specialized train
                 <p style="font-size:15px"><b>Course:</b> Quantum Computing for Machine Learning and Optimization</p>
                 <p style="font-size:14px">Participated in the onsite program. Selected as one of only <b>4 students from Bangladesh</b> for this prestigious international summer school.</p>
                 <p><b>June 2024</b></p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+<!-- Honors & Service -->
+        <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;">
+          <tbody>
+            <tr>
+              <td>
+                <h2>Honors &amp; Service</h2>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+          <tbody>
+            <tr>
+              <td style="padding:8px 16px">
+                <p><b>Volunteer, EMNLP 2026</b> &mdash; The 2026 Conference on Empirical Methods in Natural Language Processing, Budapest, Hungary <span style="float:right"><b>2026</b></span></p>
+                <p><b>University Merit Scholarship</b> &mdash; Directorate of Secondary and Higher Education, Ministry of Education, Bangladesh. Awarded for outstanding academic performance in undergraduate studies. <span style="float:right"><b>2026</b></span></p>
+                <p><b>JAVA-based Programming Problem-Solving Study</b> &mdash; ARCED Foundation in collaboration with University of Colorado Denver and UC San Diego, Dhaka, Bangladesh <span style="float:right"><b>2022</b></span></p>
               </td>
             </tr>
           </tbody>
